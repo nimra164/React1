@@ -1,0 +1,93 @@
+/* Full screen background & center alignment */
+
+  .app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;   /* ✅ ab ye full screen lega */
+  width: 100%;
+  background: linear-gradient(135deg, #6a11cb 0%, #3e0240 100%);
+}
+
+
+/* Card styling */
+.generator {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.generator h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #333;
+}
+
+/* Inputs */
+.input-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 12px 0;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.input-group label {
+  margin-left: 10px;
+  font-size: 14px;
+  color: #444;
+}
+
+input[type="number"] {
+  width: 70px;
+  padding: 6px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Buttons */
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background: #c425d2;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0e0e0f;
+}
+
+/* Output */
+.output {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3f3f3;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.output span {
+  font-family: monospace;
+  font-size: 16px;
+  word-break: break-all;
+}
+
+.copy-btn {
+  width: auto;
+  padding: 6px 12px;
+  font-size: 14px;
+}
